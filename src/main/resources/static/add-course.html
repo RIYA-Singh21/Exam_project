@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Course</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<nav class="navbar">
+    <div class="nav-left">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png"
+             alt="logo" class="logo">
+        <span class="project-name">Mthree Academy</span>
+    </div>
+
+    <div class="nav-right">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="add-course.html">Add Course</a>
+        <a href="view-courses.html">View Courses</a>
+    </div>
+</nav>
+
+
+<div class="main-content">
+    <div class="form-card">
+        <h2>Add Course</h2>
+
+        <input id="code" placeholder="Course Code">
+        <input id="name" placeholder="Course Name">
+        <input id="duration" type="number" placeholder="Duration (months)">
+
+        <select id="level" style="width: 96%;">
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+        </select>
+
+        <button onclick="addCourse()">Save Course</button>
+    </div>
+</div>
+
+<footer>© 2026 Academic Management System</footer>
+
+<script src="js/course.js"></script>
+</body>
+</html>
