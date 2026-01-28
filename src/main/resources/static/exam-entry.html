@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enter Exam</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-left">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png"
+             class="logo">
+        <span class="project-name">Mthree Academy</span>
+    </div>
+
+    <div class="nav-right">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="exam-entry.html" class="active">Exam</a>
+    </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+    <div class="form-card">
+        <h2 style="text-align:center">Enter Exam Details</h2>
+
+        <input class="form-input" type="number" id="studentId" placeholder="Student ID">
+
+        <input class="form-input" type="number" id="courseId" placeholder="Course ID">
+
+        <input class="form-input" type="text" id="courseName" placeholder="Course Name">
+
+        <button class="btn edit" onclick="startExam()">
+            Proceed to Exam
+        </button>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Academic Management System
+</footer>
+
+<script src="js/exam-entry.js"></script>
+</body>
+</html>

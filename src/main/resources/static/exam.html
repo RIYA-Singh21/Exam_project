@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exam</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-left">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png"
+             class="logo">
+        <span class="project-name">Mthree Academy</span>
+    </div>
+
+    <div class="nav-right">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="exam-entry.html" class="active">Exam</a>
+    </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+    <div class="form-card exam-container">
+        <h2 id="courseTitle" style="text-align:center"></h2>
+        <p class="form-subtitle" style="text-align:center">
+            Answer all questions before submitting
+        </p>
+
+        <form id="examForm"></form>
+
+        <!-- Submit button wrapper -->
+        <div id="submitExamWrapper" class="submit-exam-wrapper">
+            <button id="submitExamBtn" class="btn-submit-exam" onclick="submitExam()">
+                Submit Exam
+            </button>
+        </div>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Academic Management System
+</footer>
+
+<script src="js/exam-new.js"></script>
+</body>
+</html>
